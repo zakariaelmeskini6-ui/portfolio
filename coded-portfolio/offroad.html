@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Off Road Treasure Quest - Case Study</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <style>
+        .case-study-content {
+            width: 100%;
+            max-width: 1600px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+        }
+        .case-study-content img {
+            width: 100%;
+            display: block;
+        }
+        .back-nav {
+            padding: var(--space-xl) var(--space-lg);
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding-top: calc(var(--nav-height) + var(--space-xl));
+        }
+        .back-nav a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-secondary);
+            font-size: var(--fs-small);
+            font-weight: var(--fw-medium);
+            transition: color var(--duration-fast);
+        }
+        .back-nav a:hover {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav" style="background: rgba(5, 5, 5, 0.85); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border);">
+        <div class="container nav__inner">
+            <a href="index.html" class="nav__logo">zakaria<span>.</span></a>
+            <div class="nav__links" id="navLinks">
+                <a href="index.html#work" class="nav__link">Selected Works</a>
+                <a href="index.html#about" class="nav__link">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="back-nav">
+        <a href="index.html#work">← Back to Portfolio</a>
+    </div>
+
+    <!-- Case Study Image Content -->
+    <main class="case-study-content">
+        <img src="images/offroad.png" alt="Off Road Treasure Quest Full Case Study">
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" style="background: var(--bg-card); border-top: 1px solid var(--border); margin-top: var(--space-3xl);">
+        <div class="container footer__inner">
+            <p class="footer__copy">© 2026 Zakaria El Meskini. Designed with intention.</p>
+            <div class="footer__links">
+                <a href="index.html" class="footer__link">Home</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
